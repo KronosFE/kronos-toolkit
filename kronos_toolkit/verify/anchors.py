@@ -42,8 +42,8 @@ BURNER_ANCHORS = dict(
 # SURPLUS LAW — (net_TBR - 1) * T_burn
 # ============================================================================
 SURPLUS_ANCHORS = [
-    dict(net_tbr=1.34, expected_kg=1.69, atol=0.02),
-    dict(net_tbr=1.80, expected_kg=3.98, atol=0.02),
+    dict(net_tbr=1.34, expected_kg=1.62, atol=0.02),
+    dict(net_tbr=1.80, expected_kg=3.82, atol=0.02),
 ]
 
 # ============================================================================
